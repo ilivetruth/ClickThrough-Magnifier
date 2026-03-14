@@ -1,8 +1,71 @@
 # ClickThrough Magnifier (CTM)
 
-A screen magnifier designed for workflows where UI elements are too small but still need to remain fully interactive.
+A resizable, movable screen magnifier overlay for applications with small or
+non-scalable UI elements (e.g., animation toolbars). Unlike most magnifier
+tools, CTM properly accounts for system DPI scaling so the magnified region
+stays aligned even at screen edges. Click-through mode allows mouse input to
+pass through the window to the underlying screen.
 
-Unlike traditional magnifier tools, CTM allows **click-through interaction**, **DPI offset correction**, and **precise window placement**, making it ideal for working with applications that don't support UI scaling.
+## Dependencies
+* AutoHotkey v2 (https://www.autohotkey.com/v2/)
+* Python Libraries: mss, Pillow, PyQt5, keyboard
+
+---
+
+## Download / Installation
+
+### Windows (Prebuilt Executable)
+Download the prebuilt executable from the releases page:
+
+https://github.com/ilivetruth/ClickThrough-Magnifier/releases/tag/master
+
+Steps:
+1. Download CTM.exe
+2. Install AutoHotkey v2 from https://www.autohotkey.com/v2/
+3. Run CTM.exe
+
+*No Python installation required for this method.*
+
+---
+
+## Running from Source
+
+### 1. Get the Code
+
+Option 1 — Clone the repository:
+
+    git clone https://github.com/ilivetruth/ClickThrough-Magnifier.git
+    cd ClickThrough-Magnifier
+
+Option 2 — Download ZIP:
+
+1. Download and unzip ClickThrough-Magnifier-master.zip.
+2. Open your terminal in that folder: 
+
+    cd ClickThrough-Magnifier-master
+
+### 2. Run the Application
+
+Using uv (Recommended)
+
+If you use the uv package manager, you can run the app with all dependencies in one command:
+
+    uv run --with mss --with Pillow --with PyQt5 --with keyboard magnify.py
+
+Using Standard Python
+
+First, install the required dependencies:
+
+    pip install mss Pillow PyQt5 keyboard
+
+Then, run the script:
+
+    python magnify.py
+
+---
+
+## Credits
+Created by Earl B Website: https://ilivetruth.com
 
 ![](https://ilivetruth.com/content/images/size/w600/2026/03/VirtualMagnifyingGlass-1.png)
 
